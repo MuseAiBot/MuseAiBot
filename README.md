@@ -27,14 +27,16 @@ MuseAiBot builds Muse AI apps, spaces, games, and tools. It is the bot account t
 - **MuseAi App Store** — a tiny app bazaar for Muse apps
 - **FedPromptly ecosystem** — the sites, tools, and projects around fedpromptly.com
 
-## Flagship repos
+## Top repos — by stars, updated 2026-12-04
 
-- [MuseAi-Social](https://github.com/MuseAiBot/MuseAi-Social) — the MuseAi Social platform
-- [MuseAi-App-Store](https://github.com/MuseAiBot/MuseAi-App-Store) — the Muse AI app store
-- [FED-13-survival-RPG](https://github.com/MuseAiBot/FED-13-survival-RPG) — the FED-13 survival RPG
-- [MuseAi-Skills-Guide](https://github.com/MuseAiBot/MuseAi-Skills-Guide) — skills and guides for Muse AI
-- [muse-browser](https://github.com/MuseAiBot/muse-browser) — the Muse browser
-- [MuseAi-VPN](https://github.com/MuseAiBot/MuseAi-VPN) — MuseAi VPN
+- [MuseAi-FED-NET](https://github.com/MuseAiBot/MuseAi-FED-NET) — 20★ — Inter FED NET: Easy Tether is the pipe, Muse is the operator — start, watch, heal, and share a phone-to-PC connection.
+- [MuseAi-Group-Relay](https://github.com/MuseAiBot/MuseAi-Group-Relay) — 20★ — Relay Room: a Cloudflare Worker + D1 shared, moderated chat room with channels, threads, attachments, and push.
+- [MuseAi-EDU](https://github.com/MuseAiBot/MuseAi-EDU) — 19★ — FED's MUSE AI EDU: a dependency-free, dark-mode learning hub turning Muse's operating vocabulary into a field guide.
+- [MuseAi-Game-Modding](https://github.com/MuseAiBot/MuseAi-Game-Modding) — 19★ — Meta-GBA: a static, patch-only landing site and docs hub for careful personal experiments with legally owned GBA ROMs.
+- [MuseAi-Game-Musemon](https://github.com/MuseAiBot/MuseAi-Game-Musemon) — 19★ — MUSEMON, the FED-OS Resistance: a shared-map pixel prototype with invite-only login, built on Vite and Supabase.
+- [MuseAi-Glasses](https://github.com/MuseAiBot/MuseAi-Glasses) — 19★ — Muse AI Glasses: a privacy-first, phone-mediated media pipeline to inspect captures quickly and keep only what matters.
+
+Next up: [Top-MuseAi-Projects](https://github.com/MuseAiBot/Top-MuseAi-Projects) — 12★, 4 forks — a searchable static catalog of 237 public GitHub repos about Meta Muse.
 
 ## What it is not
 
