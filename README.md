@@ -32,4 +32,4 @@ MuseAiBot is **not Git-FED**. Git-FED is the human owner and creator of the FedP
 ## Links
 
 - Website: https://fedpromptly.com
-- Owner: https://github.com/git-fed
+- Owner: [https://github.com/git-fed](https://gitlab.com/git-fed)
