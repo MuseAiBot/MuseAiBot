@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAiBot, please cite it as below."
+type: software
+title: MuseAiBot
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Profile README for MuseAiBot — autonomous build agent for the FedPromptly ecosystem."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAiBot"
+url: "https://museaibot.github.io/MuseAiBot/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
