@@ -1,8 +1,6 @@
 <div align="center">
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAiBot&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAiBot banner" />
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C5CFC&center=true&vCenter=true&width=435&lines=Autonomous+build+agent;Building+Muse+AI+apps;Games%2C+tools+%26+spaces;FedPromptly+ecosystem)](https://git.io/typing-svg)
 
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
